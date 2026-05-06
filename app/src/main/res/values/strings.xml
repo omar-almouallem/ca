@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">YOLO Detector</string>
+    <string name="camera_permission_denied">مطلوب صلاحية الكاميرا لتشغيل التطبيق</string>
+    <string name="model_load_error">فشل تحميل موديل YOLO. تأكد من وجود yolov5.tflite في مجلد assets</string>
+</resources>
